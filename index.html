@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="lv">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>DOM — Dinamisks saturs</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="wrap">
+    <h1>DOM — Dinamiskais saturs</h1>
+    <p class="muted">Elementa izvēle → teksta/stila maiņa → jauna elementa izveide → dzēšana</p>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>DOM praktiskais piemērs</h2>
+
+      <h3 id="demoTitle">Sākotnējais virsraksts</h3>
+      <p class="muted">Nospied pogu: JS nomainīs tekstu un stilu, pievienos jaunu elementu un pēc 3 sekundēm to izdzēsīs.</p>
+
+      <button id="domBtn" type="button">Izpildīt DOM darbības</button>
+      <div id="zona" class="zona"></div>
+
+     
+      <details class="hint">
+        <summary>3 metodes elementu izvēlei</summary>
+        <ul>
+          <li><code>document.getElementById()</code></li>
+          <li><code>document.querySelector()</code></li>
+          <li><code>document.querySelectorAll()</code> (vai <code>getElementsByClassName()</code>)</li>
+        </ul>
+      </details>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
